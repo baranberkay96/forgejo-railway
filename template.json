@@ -1,5 +1,5 @@
 {
-  "name": "Forgejo 17 Git Forge",
+  "name": "Forgejo Git Forge",
   "description": "Self-hosted Git forge: repos, pull requests, issues, packages, SSH",
   "category": "Other",
   "tags": [
@@ -275,5 +275,6 @@
         }
       }
     }
-  }
+  },
+  "idSeed": "Forgejo 17 Git Forge"
 }

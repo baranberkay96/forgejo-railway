@@ -1,6 +1,6 @@
-# Forgejo 17 Git Forge: composer spec
+# Forgejo Git Forge: composer spec
 
-Listing name: **Forgejo 17 Git Forge**
+Listing name: **Forgejo Git Forge**
 Description (66 chars): Self-hosted Git forge: repos, pull requests, issues, packages, SSH
 Category: Other. Icon: `https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/forgejo.svg`
 Repository: `baranberkay96/forgejo-railway` (this folder is the repo root).
